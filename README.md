@@ -4,7 +4,7 @@ Gắn Google Drive, OneDrive, Dropbox, S3, WebDAV, SFTP, FTP, SMB hoặc thư m�
 
 ## Tải về
 
-Vào mục **Releases** và tải `rustmount.exe` (Windows 64-bit, không cần cài đặt).
+Tải [`rustmount.exe`](https://github.com/Dohoang1/rustmount/raw/main/rustmount.exe) (Windows 64-bit, không cần cài đặt).
 
 Một số chế độ gắn ổ cần cài thêm [WinFsp](https://winfsp.dev).
 
